@@ -70,6 +70,24 @@ for (const v of yt?.videos ?? []) {
   known.add(v.id);
 }
 
+// Moves from your own list, each with a tutorial found on YouTube (data/added-moves.json).
+const extra = existsSync(resolve(root, 'data/added-moves.json')) ? read('data/added-moves.json').moves : [];
+let fromList = 0;
+for (const e of extra) {
+  const key = keyOf(e.name);
+  let m = byKey.get(key);
+  if (!m) {
+    let id = e.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    while (ids.has(id)) id += '-2';
+    ids.add(id);
+    m = { id, name: e.name, creator: e.creator, difficulty: null, starter: null, description: null, links: [], iconic: false, category: e.category, source: 'list' };
+    moves.push(m);
+    byKey.set(key, m);
+    fromList++;
+  }
+  for (const l of e.links) if (!m.links.some((x) => x.url === l.url)) m.links.push(l);
+}
+
 // Hand-set families for tricks the titles could not place.
 const overrides = existsSync(resolve(root, 'data/overrides.json')) ? read('data/overrides.json').families : {};
 for (const m of moves) if (overrides[m.name]) m.category = overrides[m.name][0];
@@ -196,6 +214,6 @@ writeFileSync(
   resolve(root, 'src/data/moves.json'),
   JSON.stringify({ source: hub.source, checked: hub.checked, youtubeFetched: yt?.fetched ?? null, moves }, null, 1),
 );
-console.log(`${moves.length} moves: ${hub.moves.length} from the Hub guide, ${added} new from YouTube, ${merged} extra tutorials attached to existing tricks.`);
+console.log(`${moves.length} moves: ${hub.moves.length} from the Hub guide, ${added} new from YouTube, ${fromList} from your list, ${merged} extra tutorials attached to existing tricks.`);
 console.log(`Removed ${cutLinks} links that don't teach, and ${empty.length} tricks left with nothing to learn from: ${empty.join(', ')}`);
 console.log(JSON.stringify(moves.reduce((a, m) => ((a[m.category] = (a[m.category] ?? 0) + 1), a), {})));

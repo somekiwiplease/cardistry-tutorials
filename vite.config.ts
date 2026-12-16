@@ -45,6 +45,7 @@ function seo(): Plugin {
         `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`,
       ].filter(Boolean).join('\n    ');
       const body = `<main><h1>Cardistry Tutorials</h1><p>${moves.length} cardistry moves, from beginner cuts and fans to advanced aerials and isolations, each linked to its tutorial.</p><ul>${list}</ul><h2>Cardistry FAQ</h2>${faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</main>`;
+      html = html.replaceAll('%MOVE_COUNT%', String(moves.length));
       return html.replace('</head>', `    ${head}\n  </head>`).replace('<div id="root"></div>', `<div id="root">${body}</div>`);
     },
     generateBundle() {

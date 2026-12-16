@@ -706,6 +706,30 @@
    "cardistryBase": "https://cardistrybase.com/moves/8155dfff-3257-4678-ad11-b33328763585"
   },
   {
+   "id": "190-helix",
+   "name": "190 Helix",
+   "creator": null,
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/tSPXInF6fdU",
+     "kind": "tutorial",
+     "teacher": "XCM",
+     "status": "ok",
+     "title": "190 Helix False Cut Tutorial//Learn Cardistry"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "3-packet-cut",
    "name": "3 Packet Cut",
    "creator": null,
@@ -724,6 +748,54 @@
    "iconic": false,
    "category": "Two-handed cuts",
    "source": "youtube",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "3pac-shakur",
+   "name": "3Pac Shakur",
+   "creator": "Chris Ramsey",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/AgsIfxtVjkk",
+     "kind": "tutorial",
+     "teacher": "Chris Ramsay",
+     "status": "ok",
+     "title": "BEGINNER FLOURISH TUTORIAL // 3pac Shakur"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "50k",
+   "name": "50K",
+   "creator": "Chris Ramsey",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/Rx4PK3clfbg",
+     "kind": "tutorial",
+     "teacher": "Chris Ramsay",
+     "status": "ok",
+     "title": "50K - FLOURISH TUTORIAL"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
    "categories": [
     "Two-handed cuts"
    ],
@@ -750,6 +822,102 @@
    "source": "youtube",
    "categories": [
     "Combos"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "adobo",
+   "name": "Adobo",
+   "creator": "Addison Reynoso",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/U_VfOp2eJ8E",
+     "kind": "tutorial",
+     "teacher": "MagicCommunity",
+     "status": "ok",
+     "title": "Addison Reynoso : Adobo (Tutorial) | Theory11"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "air-cut",
+   "name": "Air cut",
+   "creator": "wcklx",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/oElRj_rvPk0",
+     "kind": "tutorial",
+     "teacher": "wcklx",
+     "status": "ok",
+     "title": "False Cut Tutorial based on Swing Cut and Air Cut || Cardistry Tutorial by wcklx"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "air-false-cut",
+   "name": "Air false cut",
+   "creator": "wcklx",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/KPy_5oRV4m0",
+     "kind": "tutorial",
+     "teacher": "wcklx",
+     "status": "ok",
+     "title": "AIR FALSE CUT CARD FLOURISH || CARDISTRY TUTORIAL"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "alcubierre",
+   "name": "Alcubierre",
+   "creator": "Beckett Behel",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/FetnOiJ7eNs",
+     "kind": "tutorial",
+     "teacher": "Beckett Behel",
+     "status": "ok",
+     "title": "Cardistry Tutorial — Alcubierre"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
    ],
    "levelSource": "you"
   },
@@ -802,6 +970,30 @@
    "levelSource": "you"
   },
   {
+   "id": "ambush",
+   "name": "Ambush",
+   "creator": "Tse Hao Tan",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/5KgIdBcsczY",
+     "kind": "tutorial",
+     "teacher": "Tan T.H.",
+     "status": "ok",
+     "title": "Cardistry Tutorial: Ambush (Easy Two-Handed Cut)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "anaconda",
    "name": "Anaconda",
    "creator": "Bone Ho",
@@ -824,6 +1016,30 @@
     "Aerials & drops"
    ],
    "cardistryBase": "https://cardistrybase.com/moves/ec35e4e1-71db-498a-b2ff-becdca642c29"
+  },
+  {
+   "id": "anchovies",
+   "name": "Anchovies",
+   "creator": "Yannik Strozinsky",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/w0u4cOsLh5s",
+     "kind": "tutorial",
+     "teacher": "Usagi Creative Studios",
+     "status": "ok",
+     "title": "Yannik Strozinsky – Anchovies [Cardistry Tutorial]"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "angel",
@@ -856,6 +1072,54 @@
     "Isolations"
    ],
    "cardistryBase": "https://cardistrybase.com/moves/31ad039c-3724-497d-9549-8e37b035bae2"
+  },
+  {
+   "id": "aquila",
+   "name": "Aquila",
+   "creator": "Kaitlyn Chen",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/IEu8lTdDAu0",
+     "kind": "tutorial",
+     "teacher": "Gemini Decks",
+     "status": "ok",
+     "title": "AQUILA CARDISTRY TUTORIAL by Kaitlyn Chen"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "armchair",
+   "name": "Armchair",
+   "creator": "Nate Lex",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/7X1_c4X94Eo",
+     "kind": "tutorial",
+     "teacher": "AllAboutPlayingCards",
+     "status": "ok",
+     "title": "Armchair -Cardistry Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "armspread",
@@ -939,6 +1203,30 @@
    "levelSource": "Cardistry Base"
   },
   {
+   "id": "artemis",
+   "name": "Artemis",
+   "creator": null,
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/luAG4fJLeIk",
+     "kind": "tutorial",
+     "teacher": "Gardha Satria Fadillah",
+     "status": "ok",
+     "title": "ARTEMIS CARDISTRY TUTORIAL INDONESIA"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "atm",
    "name": "ATM",
    "creator": "Oliver Sogard",
@@ -984,6 +1272,30 @@
    "categories": [
     "Two-handed cuts"
    ]
+  },
+  {
+   "id": "aura",
+   "name": "Aura",
+   "creator": "Conor O´Kane",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/9GXTcAmg9bQ",
+     "kind": "tutorial",
+     "teacher": "Conor O'Kane",
+     "status": "ok",
+     "title": "Aura // Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "backstroke",
@@ -1162,6 +1474,30 @@
     "Combos"
    ],
    "cardistryBase": "https://cardistrybase.com/moves/9cdf95a9-e5a9-4835-99ed-09247ae57e03"
+  },
+  {
+   "id": "bivot",
+   "name": "Bivot",
+   "creator": "Broderick Rosete",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/g2tPMONxTWk",
+     "kind": "tutorial",
+     "teacher": "Nyx Cards",
+     "status": "ok",
+     "title": "\"Bivot\" Tutorial - Broderick Rosete - Nyx Cards"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "blackhawk",
@@ -1359,6 +1695,30 @@
    "levelSource": "Cardistry Base"
   },
   {
+   "id": "brooklyn",
+   "name": "Brooklyn",
+   "creator": "Nate Lex",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/RT50YurfUtc",
+     "kind": "tutorial",
+     "teacher": "X-Decks",
+     "status": "ok",
+     "title": "Cardistry Tutorial: Brooklyn (Original)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "brush",
    "name": "Brush",
    "creator": null,
@@ -1382,6 +1742,30 @@
    ],
    "cardistryBase": "https://cardistrybase.com/moves/36b9bf55-1167-41f3-81c6-3d90a8402389",
    "levelSource": "Cardistry Base"
+  },
+  {
+   "id": "bubblewrap",
+   "name": "Bubblewrap",
+   "creator": "Beau Challis",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/e_Uqk7j9Whw",
+     "kind": "tutorial",
+     "teacher": "DamienMagician",
+     "status": "ok",
+     "title": "Cardistry Tutorial // Bubblewrap By Beau Challis"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "budget-cuts",
@@ -1667,6 +2051,30 @@
    "cardistryBase": "https://cardistrybase.com/moves/3126bf79-c9b8-4b9a-a6b9-9f5b2450cc74"
   },
   {
+   "id": "chalice",
+   "name": "Chalice",
+   "creator": "Tse Hao Tan",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/PQ5frYU0bus",
+     "kind": "tutorial",
+     "teacher": "Tan T.H.",
+     "status": "ok",
+     "title": "Cardistry Tutorial: Chalice (Intermediate Two-Handed Cut)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "chan",
    "name": "Chan",
    "creator": "Nguyen Hoang Duy",
@@ -1837,6 +2245,54 @@
    "levelSource": "you"
   },
   {
+   "id": "chromo",
+   "name": "Chromo",
+   "creator": "Matthew Davis",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/BVVt3WoKS74",
+     "kind": "tutorial",
+     "teacher": "Nyx Cards",
+     "status": "ok",
+     "title": "\"Chromo\" Tutorial - Matthew Davis - Nyx Cards"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "clockwork",
+   "name": "Clockwork",
+   "creator": "Andre Lionel",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/AjWKEKlZtAo",
+     "kind": "tutorial",
+     "teacher": "XCM",
+     "status": "ok",
+     "title": "Clockwork//Card Flourish Tutorial//Learn Cardistry"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "clustercuss",
    "name": "Clustercuss",
    "creator": null,
@@ -1860,6 +2316,30 @@
    ],
    "cardistryBase": "https://cardistrybase.com/moves/0f92d086-fcb1-48e5-a42b-9eca50f3bf8d",
    "levelSource": "Cardistry Base"
+  },
+  {
+   "id": "coast",
+   "name": "Coast",
+   "creator": "Geraint Clark",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/_db-Fy8hAL0",
+     "kind": "tutorial",
+     "teacher": "Ellusionist",
+     "status": "ok",
+     "title": "COAST // TUTORIAL by GERAINT CLARKE"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "compactor",
@@ -1962,6 +2442,30 @@
    "levelSource": "you"
   },
   {
+   "id": "corkscrew",
+   "name": "Corkscrew",
+   "creator": "Kevin Ho",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/35llCrdNssE",
+     "kind": "tutorial",
+     "teacher": "Kevin Ho",
+     "status": "ok",
+     "title": "Cardistry Tutorial - Corkscrew Closer by Kevin Ho"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "corner-spin-grip",
    "name": "Corner Spin Grip",
    "creator": null,
@@ -1982,6 +2486,30 @@
    "source": "youtube",
    "categories": [
     "Basics"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "crate-opener",
+   "name": "Crate opener",
+   "creator": "Nate Lex",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/ILmQzJ8cDWw",
+     "kind": "tutorial",
+     "teacher": "X-Decks",
+     "status": "ok",
+     "title": "Shuffle Cards Like a Pro: Crate Opener (Cardistry Tutorial)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
    ],
    "levelSource": "you"
   },
@@ -2030,6 +2558,30 @@
    "categories": [
     "Fans & spreads"
    ]
+  },
+  {
+   "id": "crest",
+   "name": "Crest",
+   "creator": "John Stessel",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/poUSMoWT1As",
+     "kind": "tutorial",
+     "teacher": "John Stessel",
+     "status": "ok",
+     "title": "How to Slide a Card Down Your Hand // Crest by John Stessel (Tutorial)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "crossed",
@@ -2160,6 +2712,30 @@
    "cardistryBase": "https://cardistrybase.com/moves/95731064-8867-4a40-a7c0-e53aa0b08429"
   },
   {
+   "id": "dizziness",
+   "name": "Dizziness",
+   "creator": "Seleznev Dmitry",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/WSiZy7eS7mo",
+     "kind": "tutorial",
+     "teacher": "Dmitrii Seleznev",
+     "status": "ok",
+     "title": "Dizziness │ Cardistry Tutorial by Seleznev Dmitrii"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "dodge",
    "name": "Dodge",
    "creator": "Chase Duncan",
@@ -2178,6 +2754,30 @@
    "iconic": false,
    "category": "Two-handed cuts",
    "source": "youtube",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "donut",
+   "name": "Donut",
+   "creator": "Shivraj Mozaria",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/f-R8Jk4kUCU",
+     "kind": "tutorial",
+     "teacher": "Shiv",
+     "status": "ok",
+     "title": "Donut Tutorial // Cardistry"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
    "categories": [
     "Two-handed cuts"
    ],
@@ -2404,6 +3004,150 @@
    "cardistryBase": "https://cardistrybase.com/moves/ea707780-d20d-4d23-810e-b7fe12dd7d2a"
   },
   {
+   "id": "easy-bridge",
+   "name": "Easy Bridge",
+   "creator": null,
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/orfjkaeqTks",
+     "kind": "tutorial",
+     "teacher": "School of Cardistry",
+     "status": "ok",
+     "title": "Cardistry for Beginners: Two-handed Cuts - Easy Bridge Display Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Displays & structures",
+   "source": "list",
+   "categories": [
+    "Displays & structures"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "easy-square",
+   "name": "Easy Square",
+   "creator": null,
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/Y--mKMSKSoM",
+     "kind": "tutorial",
+     "teacher": "School of Cardistry",
+     "status": "ok",
+     "title": "Cardistry for Beginners: Two-handed Cuts - Easy Square Display Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Displays & structures",
+   "source": "list",
+   "categories": [
+    "Displays & structures"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "edith",
+   "name": "Edith",
+   "creator": "Vinney Margot",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/n6LSvy-tlps",
+     "kind": "tutorial",
+     "teacher": "Vinney Margot",
+     "status": "ok",
+     "title": "EDITH | Cardistry | Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "elle",
+   "name": "Elle",
+   "creator": "Tan T.H.",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/XvP3hYPpOow",
+     "kind": "tutorial",
+     "teacher": "Tan T.H.",
+     "status": "ok",
+     "title": "Cardistry Tutorial: Elle (Easy Two-Handed Cut)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "enterprise",
+   "name": "Enterprise",
+   "creator": "Broderick Rosete",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/Nu3OPaJbVJ8",
+     "kind": "tutorial",
+     "teacher": "Nyx Cards",
+     "status": "ok",
+     "title": "\"Enterprise\" Tutorial - Broderick Rosete - Nyx Cards"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "epidural",
+   "name": "Epidural",
+   "creator": "Chris Ramsey",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/FPMGduY0KTI",
+     "kind": "tutorial",
+     "teacher": "Chris Ramsay",
+     "status": "ok",
+     "title": "EPIDURAL // TUTORIAL (Card Flourish)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "erdnase-go-round",
    "name": "Erdnase Go Round",
    "creator": "Dan and Dave Buck",
@@ -2554,6 +3298,54 @@
    "levelSource": "you"
   },
   {
+   "id": "faux",
+   "name": "Faux",
+   "creator": "Chris Ramsey",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/QNe-AjQs5hE",
+     "kind": "tutorial",
+     "teacher": "Chris Ramsay",
+     "status": "ok",
+     "title": "FAUX (foh) // TUTORIAL (False cut)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "feldspar",
+   "name": "Feldspar",
+   "creator": "Beckett Behel",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/uhTOGJi_pIw",
+     "kind": "tutorial",
+     "teacher": "Beckett Behel",
+     "status": "ok",
+     "title": "Cardistry Tutorial — Feldspar (all variations)"
+    }
+   ],
+   "iconic": false,
+   "category": "One-handed cuts",
+   "source": "list",
+   "categories": [
+    "One-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "ferris",
    "name": "Ferris",
    "creator": "Dan and Dave Buck",
@@ -2576,6 +3368,54 @@
     "Twirls"
    ],
    "cardistryBase": "https://cardistrybase.com/moves/ad6b2b14-626c-40cb-8c0c-400ee742b38c"
+  },
+  {
+   "id": "ferris-wheel",
+   "name": "Ferris Wheel",
+   "creator": "John Stessel",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/YM_Y6WWXVEg",
+     "kind": "tutorial",
+     "teacher": "John Stessel",
+     "status": "ok",
+     "title": "This Card Flourish Has Made Me Thousands $$$ //  Ferris Wheel Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "fiasco",
+   "name": "Fiasco",
+   "creator": "Tse Hao Tan",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/H07nd252kJs",
+     "kind": "tutorial",
+     "teacher": "Tan T.H.",
+     "status": "ok",
+     "title": "Cardistry Tutorial: Fiasco (Easy Two-Handed Cut)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "fireblast",
@@ -2602,6 +3442,77 @@
    ],
    "cardistryBase": "https://cardistrybase.com/moves/096216dd-dee7-4e0c-980e-d433d6c415b9",
    "levelSource": "Cardistry Base"
+  },
+  {
+   "id": "fission",
+   "name": "Fission",
+   "creator": "Yang Chan",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/DH1UnMcUDss",
+     "kind": "tutorial",
+     "teacher": "Reggie_the_cardist",
+     "status": "ok",
+     "title": "Fission Cardistry Tutorial (move by Yang Chan)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "hub",
+   "categories": [
+    "Two-handed cuts"
+   ]
+  },
+  {
+   "id": "fixture",
+   "name": "Fixture",
+   "creator": "Matthew Davis",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/YHJTUBUxPtk",
+     "kind": "tutorial",
+     "teacher": "Nyx Cards",
+     "status": "ok",
+     "title": "\"Fixture\" Tutorial - Matthew Davis - Nyx Cards"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "flappy",
+   "name": "Flappy",
+   "creator": "David Beancurd",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/90mwq9S4a5s",
+     "kind": "tutorial",
+     "teacher": "Best Cardist Alive",
+     "status": "ok",
+     "title": "FLAPPY - David Beancurd - Cardistry Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "flashie",
@@ -2811,6 +3722,30 @@
    "levelSource": "Cardistry Base"
   },
   {
+   "id": "flipity-dip",
+   "name": "Flipity Dip",
+   "creator": null,
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/BoUpsjbk-ik",
+     "kind": "tutorial",
+     "teacher": "52Kards",
+     "status": "ok",
+     "title": "Tutorial: Flipity Dip False Cut"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "flippy",
    "name": "Flippy",
    "creator": "Nguyen Hoang Duy",
@@ -2892,6 +3827,30 @@
    "cardistryBase": "https://cardistrybase.com/moves/3d015eb3-2de6-493c-a525-f19a436cabb9"
   },
   {
+   "id": "flucker",
+   "name": "Flucker",
+   "creator": "Nguyen Hoang Duy",
+   "difficulty": "Easy",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/mfEpg3OxYWk",
+     "kind": "tutorial",
+     "teacher": "di.cardistry",
+     "status": "ok",
+     "title": "Flucker tutorial by Nguyen Hoang Duy | Di.cardistry"
+    }
+   ],
+   "iconic": false,
+   "category": "Twirls",
+   "source": "list",
+   "categories": [
+    "Twirls"
+   ],
+   "levelSource": "you"
+  },
+  {
    "id": "flutter",
    "name": "Flutter",
    "creator": null,
@@ -2912,6 +3871,78 @@
    "source": "youtube",
    "categories": [
     "Twirls"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "foursquare",
+   "name": "Foursquare",
+   "creator": null,
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/d0EIoi6gq6Y",
+     "kind": "tutorial",
+     "teacher": "SQUAREUP",
+     "status": "ok",
+     "title": "Foursquare Tutorial #cardistry #tutorial #hobby #tricks"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "frequency",
+   "name": "Frequency",
+   "creator": "Tse Hao Tan",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/-Wd0wrN8zVg",
+     "kind": "tutorial",
+     "teacher": "Tan T.H.",
+     "status": "ok",
+     "title": "Cardistry Tutorial: Frequency (Intermediate Two-Handed Cut)"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "fresco",
+   "name": "Fresco",
+   "creator": "Vinney Margot",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/Ykqtj3hSBoo",
+     "kind": "tutorial",
+     "teacher": "Vinney Margot",
+     "status": "ok",
+     "title": "FRESCO | Cardistry | Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
    ],
    "levelSource": "you"
   },
@@ -3036,6 +4067,30 @@
    "source": "youtube",
    "categories": [
     "Twirls"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "funky-sybil",
+   "name": "Funky Sybil",
+   "creator": null,
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/C4jeGdmXvmI",
+     "kind": "tutorial",
+     "teacher": "52Kards",
+     "status": "ok",
+     "title": "Funky Sybil Cut Cardistry Tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
    ],
    "levelSource": "you"
   },
@@ -3243,6 +4298,54 @@
    ],
    "cardistryBase": "https://cardistrybase.com/moves/0622724f-a9f7-4338-84eb-35d04655852c",
    "levelSource": "Cardistry Base"
+  },
+  {
+   "id": "heat-wave",
+   "name": "Heat Wave",
+   "creator": "d4i1",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/qpgHtCYep8A",
+     "kind": "tutorial",
+     "teacher": "d4i1",
+     "status": "ok",
+     "title": "Heat Wave - tutorial"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
+  },
+  {
+   "id": "heavy-lighter",
+   "name": "Heavy Lighter",
+   "creator": "Henrik Forberg",
+   "difficulty": "Intermediate",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/SeuM-WsMdF8",
+     "kind": "tutorial",
+     "teacher": "Usagi Creative Studios",
+     "status": "ok",
+     "title": "Henrik Forberg – Heavy Lighter [Cardistry Tutorial]"
+    }
+   ],
+   "iconic": false,
+   "category": "Two-handed cuts",
+   "source": "list",
+   "categories": [
+    "Two-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "helix-fan",
@@ -3638,6 +4741,30 @@
    ],
    "cardistryBase": "https://cardistrybase.com/moves/695eaa20-71d3-4e29-8d88-4ecb0b318fb0",
    "levelSource": "Cardistry Base"
+  },
+  {
+   "id": "kettenmorgenstern",
+   "name": "Kettenmorgenstern",
+   "creator": "Beckett Behel",
+   "difficulty": "Advanced",
+   "starter": null,
+   "description": null,
+   "links": [
+    {
+     "url": "https://youtu.be/uQw40fXpHwE",
+     "kind": "tutorial",
+     "teacher": "Beckett Behel",
+     "status": "ok",
+     "title": "Cardistry Tutorial — Kettenmorgenstern"
+    }
+   ],
+   "iconic": false,
+   "category": "One-handed cuts",
+   "source": "list",
+   "categories": [
+    "One-handed cuts"
+   ],
+   "levelSource": "you"
   },
   {
    "id": "king-slinger-2",
